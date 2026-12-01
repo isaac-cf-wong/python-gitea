@@ -1953,7 +1953,7 @@ requires-dist = [
 [package.metadata.requires-dev]
 build = [{ name = "hatch", specifier = ">=1.18.2" }]
 dev = [
-    { name = "mutmut", specifier = ">=3.8.1" },
+    { name = "mutmut", specifier = ">=3.9.0" },
     { name = "prek", specifier = ">=0.5.12" },
     { name = "pytest", specifier = ">=9.2.0" },
     { name = "pytest-asyncio", specifier = ">=1.5.0" },
