@@ -36,7 +36,7 @@ dev = [
   # of its own it cannot read `--cov`, and the run dies at collection.
   "mutmut>=3.10.0",
   "prek>=0.6.0",
-  "pytest-github-actions-annotate-failures>=0.4.2",
+  "pytest-github-actions-annotate-failures>=0.4.3",
   "pytest-cov>=7.1.0",
   "pytest-mock>=3.17.0",
   "pytest>=9.2.0",
